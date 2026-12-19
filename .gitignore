@@ -1,0 +1,13 @@
+# Large media and 3D files belong in Release assets or the local F-drive archive
+*.mp4
+*.mkv
+*.mov
+*.wav
+*.blend
+*.zip
+*.7z
+*.psd
+*.exr
+*.png
+*.jpg
+!assets/README.md
